@@ -39,3 +39,8 @@ The project dependencies are listed in `requirements.txt`.
 ## Ball Motion and Collisions
 
 `physics_step()` advances the ball under gravity and handles boundary bounces and floor stopping. It checks collisions after advancing the position. `sample_launch_state()` generates a starting state.
+
+
+## Exact Collision Timing
+
+The notebook now includes `physics_step_exact()` with `vertical_step_exact()` and `horizontal_step_exact()`. These calculate collision times within a step and use the remaining time after a bounce. The original `physics_step()` remains available for comparison.
