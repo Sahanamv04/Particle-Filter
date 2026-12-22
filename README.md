@@ -33,4 +33,9 @@ The project dependencies are listed in `requirements.txt`.
 
 ## Current Notebook
 
-`PF V2.ipynb` contains the project introduction, approach heading, imports and initial parameters. Ball motion and collision functions will be added in the next stage.
+`PF V2.ipynb` contains the project introduction, approach heading, imports and initial parameters. The notebook now includes the original ball motion and collision functions.
+
+
+## Ball Motion and Collisions
+
+`physics_step()` advances the ball under gravity and handles boundary bounces and floor stopping. It checks collisions after advancing the position. `sample_launch_state()` generates a starting state.
