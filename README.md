@@ -69,3 +69,8 @@ The `Experiment` class simulates ball motion and generates noisy position observ
 ## Sensor Dropout
 
 `DROPOUT_START_STEP` and `DROPOUT_DURATION_STEPS` control when the sensor fails and for how long. The filter continues predicting during the failure.
+
+
+## Trajectory Comparison
+
+The overview plots true and estimated ball trajectories and noisy observations. The report shows position and velocity RMSE.
