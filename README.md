@@ -19,7 +19,7 @@ Python 3.12.16
 
 ## Project Status
 
-Initial project setup. The simulation and particle filter will be developed in stages.
+The main particle filter prediction now uses the exact collision model.
 
 ## Assignment
 
@@ -30,3 +30,7 @@ The assignment requirements are provided in `Portfolio1.pdf`.
 The notebook defines the ball state as `(x, y, vx, vy)`.
 
 The project dependencies are listed in `requirements.txt`.
+
+## Current Notebook
+
+`PF V2.ipynb` contains the project introduction, approach heading, imports and initial parameters. Ball motion and collision functions will be added in the next stage.
