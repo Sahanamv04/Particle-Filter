@@ -44,3 +44,8 @@ The project dependencies are listed in `requirements.txt`.
 ## Exact Collision Timing
 
 The notebook now includes `physics_step_exact()` with `vertical_step_exact()` and `horizontal_step_exact()`. These calculate collision times within a step and use the remaining time after a bounce. The original `physics_step()` remains available for comparison.
+
+
+## Particle Initialisation and Prediction
+
+`MultiBallParticleFilter` now initialises particle states and predicts their movement using `physics_step_exact()`. The initial observation can initialise particle positions. Weight updates and resampling will follow.
