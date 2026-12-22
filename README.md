@@ -63,4 +63,9 @@ The filter resamples when the effective particle count is low. It estimates posi
 
 ## Sensor Observations
 
-The `Experiment` class simulates ball motion and generates noisy position observations at variable intervals. Observations are shuffled before reaching the filter. The scheduled sensor failure will be added next.
+The `Experiment` class simulates ball motion and generates noisy position observations at variable intervals. Observations are shuffled before reaching the filter. The sensor can also fail for a configurable interval.
+
+
+## Sensor Dropout
+
+`DROPOUT_START_STEP` and `DROPOUT_DURATION_STEPS` control when the sensor fails and for how long. The filter continues predicting during the failure.
