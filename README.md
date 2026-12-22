@@ -24,3 +24,9 @@ Initial project setup. The simulation and particle filter will be developed in s
 ## Assignment
 
 The assignment requirements are provided in `Portfolio1.pdf`.
+
+## Initial Implementation
+
+The notebook defines the ball state as `(x, y, vx, vy)`.
+
+The project dependencies are listed in `requirements.txt`.
