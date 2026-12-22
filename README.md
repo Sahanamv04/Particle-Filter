@@ -89,3 +89,8 @@ The slider displays any saved time step from the experiment. It requires `ipywid
 ## Collision Model Cleanup
 
 The unused step-end collision function was removed. The filter and simulation use `physics_step_exact()`.
+
+
+## Viva Parameters
+
+The parameter cell above the time-step plots lets you change the ball count, physics, sensor settings and particle count. It reruns the experiment with those settings.
