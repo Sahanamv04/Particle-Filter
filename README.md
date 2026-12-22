@@ -33,7 +33,7 @@ The project dependencies are listed in `requirements.txt`.
 
 ## Current Notebook
 
-`PF V2.ipynb` contains the project introduction, approach heading, imports and initial parameters. The notebook now includes the original ball motion and collision functions.
+`PF V2.ipynb` contains the project introduction, approach heading, imports and initial parameters. The notebook introduced the original ball motion and collision functions before switching to exact timing.
 
 
 ## Ball Motion and Collisions
@@ -43,7 +43,7 @@ The project dependencies are listed in `requirements.txt`.
 
 ## Exact Collision Timing
 
-The notebook now includes `physics_step_exact()` with `vertical_step_exact()` and `horizontal_step_exact()`. These calculate collision times within a step and use the remaining time after a bounce. The original `physics_step()` remains available for comparison.
+The notebook now includes `physics_step_exact()` with `vertical_step_exact()` and `horizontal_step_exact()`. These calculate collision times within a step and use the remaining time after a bounce. The unused original `physics_step()` has been removed.
 
 
 ## Particle Initialisation and Prediction
@@ -79,3 +79,13 @@ The overview plots true and estimated ball trajectories and noisy observations. 
 ## Particle Snapshots
 
 Snapshot plots show particle weights, true positions, estimated positions and velocities, and available observations. The plots can display floor stopping labels.
+
+
+## Interactive Time Viewer
+
+The slider displays any saved time step from the experiment. It requires `ipywidgets` in the notebook environment.
+
+
+## Collision Model Cleanup
+
+The unused step-end collision function was removed. The filter and simulation use `physics_step_exact()`.
