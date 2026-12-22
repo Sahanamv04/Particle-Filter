@@ -1,0 +1,26 @@
+# Particle Filter – Portfolio Exam 1
+
+## Project Overview
+
+This project implements a particle filter to estimate the positions and velocities of multiple balls moving inside a rectangular box.
+
+## Assignment Objectives
+
+- Simulate balls moving under gravity.
+- Model collisions with the walls, ceiling and floor.
+- Estimate positions and velocities from noisy position observations.
+- Handle multiple indistinguishable balls.
+- Continue tracking during sensor failure.
+- Visualise the particle filter at different time steps.
+
+## Programming Language
+
+Python 3.12.16
+
+## Project Status
+
+Initial project setup. The simulation and particle filter will be developed in stages.
+
+## Assignment
+
+The assignment requirements are provided in `Portfolio1.pdf`.
