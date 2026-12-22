@@ -59,3 +59,8 @@ The filter now scores particles against noisy position observations. Probabilist
 ## Resampling and State Estimation
 
 The filter resamples when the effective particle count is low. It estimates position and velocity from a dense region of the particle distribution.
+
+
+## Sensor Observations
+
+The `Experiment` class simulates ball motion and generates noisy position observations at variable intervals. Observations are shuffled before reaching the filter. The scheduled sensor failure will be added next.
