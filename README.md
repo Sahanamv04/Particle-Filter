@@ -74,3 +74,8 @@ The `Experiment` class simulates ball motion and generates noisy position observ
 ## Trajectory Comparison
 
 The overview plots true and estimated ball trajectories and noisy observations. The report shows position and velocity RMSE.
+
+
+## Particle Snapshots
+
+Snapshot plots show particle weights, true positions, estimated positions and velocities, and available observations. The plots can display floor stopping labels.
