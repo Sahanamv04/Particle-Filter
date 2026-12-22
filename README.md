@@ -54,3 +54,8 @@ The notebook now includes `physics_step_exact()` with `vertical_step_exact()` an
 ## Observation Weighting and Matching
 
 The filter now scores particles against noisy position observations. Probabilistic matching handles unknown assignments between balls and observations. When no observation is available, the update keeps the existing weights.
+
+
+## Resampling and State Estimation
+
+The filter resamples when the effective particle count is low. It estimates position and velocity from a dense region of the particle distribution.
