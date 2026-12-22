@@ -49,3 +49,8 @@ The notebook now includes `physics_step_exact()` with `vertical_step_exact()` an
 ## Particle Initialisation and Prediction
 
 `MultiBallParticleFilter` now initialises particle states and predicts their movement using `physics_step_exact()`. The initial observation can initialise particle positions. Weight updates and resampling will follow.
+
+
+## Observation Weighting and Matching
+
+The filter now scores particles against noisy position observations. Probabilistic matching handles unknown assignments between balls and observations. When no observation is available, the update keeps the existing weights.
