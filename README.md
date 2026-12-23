@@ -1,5 +1,5 @@
-# Particle Filter — Sensor Fusion (Portfolio Exam 1)
-**Reasoning and Decision Making under Uncertainty **  
+# Particle Filter - Sensor Fusion (Portfolio Exam 1)
+Reasoning and Decision Making under Uncertainty   
 **Prof. Dr. Frank Deinzer | THWS Würzburg-Schweinfurt**
 
 ---
@@ -56,10 +56,7 @@ Track n ≥ 1 balls with unknown launch positions and velocities using noisy pos
 
 1. **Trajectory comparison** — true and estimated paths with observations.
 2. **Particle snapshots** — particle weights, true positions, estimates, velocity arrows and observations.
-3. **Stopping annotations** — impact speed and stopping time.
-4. **Interactive viewer** — inspect individual saved time steps.
-5. **Launch scenarios** — compare similar and different launches.
-
+3. **Launch scenarios** — compare similar and different launches.
 
 ---
 
@@ -67,7 +64,7 @@ Track n ≥ 1 balls with unknown launch positions and velocities using noisy pos
 
 | Parameter | Default | Meaning |
 |---|---|---|
-| `N_BALLS` | 3 (2 in viva cell) | Number of balls |
+| `N_BALLS` | 3 | Number of balls |
 | `NOISE_STD` | 3.0 | Observation noise standard deviation (m) |
 | `PARTICLES_PER_BALL` | 4000 | Particles per ball |
 | `DT` | 0.05 | Time step (s) |
@@ -90,4 +87,4 @@ python -m pip install -r requirements.txt
 python -m jupyterlab PF.ipynb
 ```
 
-Run the notebook cells from top to bottom. In VS Code, select the virtual environment as the notebook kernel. The interactive viewer requires `ipywidgets`.
+Run the notebook cells from top to bottom. In VS Code, select the virtual environment as the notebook kernel. 
