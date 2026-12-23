@@ -1,6 +1,6 @@
 # Particle Filter - Sensor Fusion (Portfolio Exam 1)
 Reasoning and Decision Making under Uncertainty   
-**Prof. Dr. Frank Deinzer | THWS Würzburg-Schweinfurt**
+Prof. Dr. Frank Deinzer | THWS Würzburg-Schweinfurt
 
 ---
 
@@ -87,4 +87,3 @@ python -m pip install -r requirements.txt
 python -m jupyterlab PF.ipynb
 ```
 
-Run the notebook cells from top to bottom. In VS Code, select the virtual environment as the notebook kernel. 
